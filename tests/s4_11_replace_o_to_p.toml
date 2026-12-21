@@ -1,0 +1,25 @@
+# 公开测试用例 — s4_11_replace_o_to_p ([214] 容不得O replace (B类))
+
+[[cases]]
+stdin = "abcdef\n"
+stdout = "abcdef\n"
+
+[[cases]]
+stdin = "OOOoooPPP\n"
+stdout = "PPPoooPPP\n"
+
+[[cases]]
+stdin = "OoO\n"
+stdout = "PoP\n"
+
+[[cases]]
+stdin = "O\n"
+stdout = "P\n"
+
+[[cases]]
+stdin = "0O0oO\n"
+stdout = "0P0oP\n"
+
+[[cases]]
+stdin = "HELLOWORLD\n"
+stdout = "HELLPWPRLD\n"

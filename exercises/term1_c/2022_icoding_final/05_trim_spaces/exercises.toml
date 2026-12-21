@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s3_05_trim_spaces"
+title = "[大一上 #192] 去除字符串首尾空格 trim (B类)"
+unit = "unit3"
+lesson = 3
+order = 5
+mode = "stdout"
+sources = ["trim_spaces.c", "harness.c"]
+hint = '''
+1. 用指针 p 从 s 头部跳过所有空格 ' '；若 *p == '\0'（空串或全空格），直接 *t = '\0' 返回。
+2. 用指针 q 指向 s 最后一个字符（s + strlen(s) - 1），向前跳过空格直到 q >= p 且 *q != ' '。
+3. 将 [p, q] 区间内所有字符原样复制到 t（中间连续空格保留），最后以 '\0' 封尾。
+'''

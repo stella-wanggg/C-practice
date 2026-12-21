@@ -1,0 +1,36 @@
+# Clings 运行状态与构建缓存
+.clings/
+.clings-state.txt
+clings_score.json
+
+# C/C++ 编译产物与调试符号
+*.out
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dSYM/
+a.out
+app
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE 与编辑器缓存
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+.cache/
+
+# 操作系统元数据
+.DS_Store
+Thumbs.db
+desktop.ini

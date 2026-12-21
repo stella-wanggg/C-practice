@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_05_reverse_name"
+title = "[大一上 #137] 交换姓和名 reverse_name (B类)"
+unit = "unit1"
+lesson = 1
+order = 5
+mode = "stdout"
+sources = ["reverse_name.c", "harness.c"]
+hint = '''
+1. 先跳过字符串开头的空格，提取第一个单词（名）的首字母 first_initial。
+2. 跳过名剩余字符及中间所有空格，提取第二个单词（姓）到临时缓冲区 last。
+3. 使用 sprintf(name, "%s, %c.", last, first_initial) 原地写回结果。
+'''

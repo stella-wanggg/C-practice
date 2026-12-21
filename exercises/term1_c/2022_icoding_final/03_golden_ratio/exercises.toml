@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s3_03_golden_ratio"
+title = "[大一上 #190] 斐波那契黄金分割 phi (B类)"
+unit = "unit3"
+lesson = 3
+order = 3
+mode = "stdout"
+sources = ["golden_ratio.c", "harness.c"]
+hint = '''
+1. 递推公式: F1 = 1, F2 = 1, Fn = F_{n-1} + F_{n-2} (n > 2)。
+2. 禁止递归！用两个整型变量 prev = 1, curr = 1 迭代推进至第 n 项即可，空间复杂度 O(1)。
+3. 返回 (double)prev / curr（务必强制转换为 double，避免整型除法截断为 0）。
+'''

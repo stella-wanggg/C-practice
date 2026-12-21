@@ -1,0 +1,25 @@
+# 公开测试用例 — ds2_03_reverse_with_stack ([大一下 #178] 用栈反转字符串 reverse (B类))
+
+[[cases]]
+stdin = "abc123.\n"
+stdout = "321cba\n"
+
+[[cases]]
+stdin = ".\n"
+stdout = "\n"
+
+[[cases]]
+stdin = "X.\n"
+stdout = "X\n"
+
+[[cases]]
+stdin = "hello world!.\n"
+stdout = "!dlrow olleh\n"
+
+[[cases]]
+stdin = "12345.ignored\n"
+stdout = "54321\n"
+
+[[cases]]
+stdin = "NoDotEOF"
+stdout = "FOEtoDoN\n"

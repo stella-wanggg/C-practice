@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds3_02_preorder_ext_stack"
+title = "[大一下 #198] 非递归先序遍历 preorder (B类)"
+unit = "unit8"
+lesson = 8
+order = 2
+mode = "stdout"
+sources = ["preorder_ext_stack.c", "harness.c"]
+hint = '''
+1. 先特判空树：if (tree == NULL) return;。
+2. 外部栈指针 S 已在驱动中初始化完毕，直接使用 stack_push(S, ...) / stack_pop(S) / stack_empty(S)。
+3. 出栈得到的是结点指针 bitree node = stack_pop(S);，调用 visit(node->tag) 后先压右子树再压左子树。
+'''

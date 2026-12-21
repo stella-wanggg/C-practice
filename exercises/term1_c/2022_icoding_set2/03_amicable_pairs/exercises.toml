@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s2_03_amicable_pairs"
+title = "[大一上 #168] 亲密数对 main (A类)"
+unit = "unit2"
+lesson = 2
+order = 3
+mode = "stdout"
+sources = ["amicable_pairs.c", "provided.c"]
+hint = '''
+1. sum_of_factors 已在 provided.c 中实现，直接声明原型并调用。
+2. 枚举 a 从 1 到 n，令 b = sum_of_factors(a)；若 a < b 且 sum_of_factors(b) == a，则输出 "(%u,%u)"（注意对 b 不作 <= n 限制，且数对之间无空格）。
+3. 循环结束后输出一个换行符 "\n"。
+'''

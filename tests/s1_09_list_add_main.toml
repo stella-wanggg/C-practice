@@ -1,0 +1,25 @@
+# 公开测试用例 — s1_09_list_add_main ([141] 链表-添加数据 main (A类))
+
+[[cases]]
+stdin = "10 20 30\n"
+stdout = "Enter 3 integers: (*first).value = 10\n(*first).value = 20\n(*first).value = 30\n"
+
+[[cases]]
+stdin = "0 0 0\n"
+stdout = "Enter 3 integers: (*first).value = 0\n(*first).value = 0\n(*first).value = 0\n"
+
+[[cases]]
+stdin = "-5 -10 -15\n"
+stdout = "Enter 3 integers: (*first).value = -5\n(*first).value = -10\n(*first).value = -15\n"
+
+[[cases]]
+stdin = "100 -200 300\n"
+stdout = "Enter 3 integers: (*first).value = 100\n(*first).value = -200\n(*first).value = 300\n"
+
+[[cases]]
+stdin = "1\n2\n3\n"
+stdout = "Enter 3 integers: (*first).value = 1\n(*first).value = 2\n(*first).value = 3\n"
+
+[[cases]]
+stdin = "2147483647 -2147483648 0\n"
+stdout = "Enter 3 integers: (*first).value = 2147483647\n(*first).value = -2147483648\n(*first).value = 0\n"

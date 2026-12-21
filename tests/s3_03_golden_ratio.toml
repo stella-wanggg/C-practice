@@ -1,0 +1,29 @@
+# 公开测试用例 — s3_03_golden_ratio ([190] 斐波那契黄金分割 phi (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "3\n"
+stdout = "0.50000\n"
+
+[[cases]]
+stdin = "8\n"
+stdout = "0.61905\n"
+
+[[cases]]
+stdin = "20\n"
+stdout = "0.61803\n"
+
+[[cases]]
+stdin = "4\n"
+stdout = "0.66667\n"
+
+[[cases]]
+stdin = "10\n"
+stdout = "0.61818\n"
+
+[[cases]]
+stdin = "35\n"
+stdout = "0.61803\n"

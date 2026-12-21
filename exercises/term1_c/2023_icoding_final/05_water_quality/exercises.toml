@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_05_water_quality"
+title = "[大一上 #208] 水质达标天数统计 qualified (B类)"
+unit = "unit4"
+lesson = 4
+order = 5
+mode = "stdout"
+sources = ["water_quality.c", "harness.c"]
+hint = '''
+1. 函数原型为 int qualified(int n, int t);，其中 n 为天数，t 为水质阈值。
+2. 函数内部循环 n 次用 scanf("%d", &value) 读入每天水质，若 value >= t（注意“不小于”含等于）则 count++。
+3. 返回 count。
+'''

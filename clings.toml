@@ -1,0 +1,50 @@
+# Clings 题库配置 — 电子科大 C 语言 & 数据结构 iCoding 往年真题库 (c-exam-clings)
+# 题目自动扫描 exercises/**/exercises.toml，按 (unit, lesson, order) 排序
+#
+# 目录与学期区分：
+#   - exercises/term1_c/  -> unit1 ~ unit5 (大一上 · 程序设计与算法 I / C 语言，36 题)
+#   - exercises/term2_ds/ -> unit6 ~ unit8 (大一下 · 程序设计与算法 II / 数据结构，17 题)
+
+# ==================== 大一上 · C 语言（程算 I） ====================
+
+[[units]]
+id = "unit1"
+title = "[大一上] 2021 iCoding 套卷一 (原题 #133-#141)"
+lessons = "01"
+
+[[units]]
+id = "unit2"
+title = "[大一上] 2022 iCoding 套卷二 (原题 #166-#171)"
+lessons = "02"
+
+[[units]]
+id = "unit3"
+title = "[大一上] 2022 iCoding 期末套卷 (原题 #188-#193)"
+lessons = "03"
+
+[[units]]
+id = "unit4"
+title = "[大一上] 2023 iCoding 期末套卷 (原题 #204-#215)"
+lessons = "04"
+
+[[units]]
+id = "unit5"
+title = "[大一上] 2023 iCoding 备选归档卷 (原题 #212/#214/#215 弃)"
+lessons = "05"
+
+# ==================== 大一下 · 数据结构（程算 II） ====================
+
+[[units]]
+id = "unit6"
+title = "[大一下] 数据结构经典真题 (原题 #113,#120,#127,#160,#162,#163)"
+lessons = "06"
+
+[[units]]
+id = "unit7"
+title = "[大一下] 2021 级数据结构期末 (原题 #176-#180,#182)"
+lessons = "07"
+
+[[units]]
+id = "unit8"
+title = "[大一下] 2022 级数据结构期末 (原题 #197-#201)"
+lessons = "08"

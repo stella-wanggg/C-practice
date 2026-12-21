@@ -1,0 +1,39 @@
+name: CI Guard
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Validate Config, Exercises & Solutions
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install clings CLI
+        run: pip install --quiet "git+https://github.com/Lingrui-Studio/clings.git"
+
+      - name: Environment smoke check
+        run: clings doctor
+
+      - name: 1. Validate clings.toml / exercises.toml / tests and file links
+        run: python3 bin/ci-verify.py --check-config
+
+      - name: 2. Verify initial exercises must fail (upstream repo & PRs only)
+        # 仅在上游模板仓或 PR 中强制检查初始态未作答，避免使用 Use this template
+        # 刷题并 push 个人进度的同学在自己的仓库触发误报红叉。
+        if: github.event_name == 'pull_request' || github.repository == 'pigeon160/clings-uestc'
+        run: python3 bin/ci-verify.py --check-initial
+
+      - name: 3. Verify all solutions pass strict compile (-Werror + ASan/UBSan) and clings check
+        run: python3 bin/ci-verify.py --check-solutions

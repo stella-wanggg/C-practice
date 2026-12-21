@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s3_06_sort_kv"
+title = "[大一上 #193] 键值对数组排序 sort_kv (B类)"
+unit = "unit3"
+lesson = 3
+order = 6
+mode = "stdout"
+sources = ["sort_kv.c", "harness.c"]
+hint = '''
+1. 使用冒泡排序对长度为 n 的结构体数组 kv 按 key 字典序升序排列。
+2. 比较键值使用 strcmp(kv[j].key, kv[j + 1].key) > 0。
+3. 结构体可以直接整体赋值交换：pair temp = kv[j]; kv[j] = kv[j + 1]; kv[j + 1] = temp;。
+'''

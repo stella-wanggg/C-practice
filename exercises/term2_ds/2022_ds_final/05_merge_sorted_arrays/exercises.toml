@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds3_05_merge_sorted_arrays"
+title = "[大一下 #201] 合并有序数组 merge_2in1 (B类)"
+unit = "unit8"
+lesson = 8
+order = 5
+mode = "stdout"
+sources = ["merge_sorted_arrays.c", "harness.c"]
+hint = '''
+1. 使用双指针 i = 0, j = 0, k = 0 同时扫描升序数组 a[0..lena-1] 和 b[0..lenb-1]。
+2. 每次取较小者写入 c[k++]，主循环结束后把剩余未扫完的一侧直接追加到 c 末尾。
+3. 注意正确处理 lena == 0 或 lenb == 0 的空数组边界。
+'''

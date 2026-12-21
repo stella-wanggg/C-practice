@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s5_01_find_max"
+title = "[大一上 #212弃] 找出最大值 find_max (B类)"
+unit = "unit5"
+lesson = 5
+order = 1
+mode = "stdout"
+sources = ["find_max.c", "harness.c"]
+hint = '''
+1. 函数内需用 scanf 读入 n 个整数（0 < n < 100）。
+2. 先读入第一个数初始化 max，再循环读入剩余 n - 1 个数，逐个更新最大值（这样即使包含负数或全 0 也能正确处理）。
+'''

@@ -1,0 +1,25 @@
+# 公开测试用例 — s4_01_sum_multiples_3 ([204] 求倍数的和 (A类))
+
+[[cases]]
+stdin = "3\n114514 1919 81\n"
+stdout = "81\n"
+
+[[cases]]
+stdin = "2\n100 100\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "10\n1 2 3 4 5 6 7 8 9 10\n"
+stdout = "18\n"
+
+[[cases]]
+stdin = "1\n0\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "5\n3 6 9 12 15\n"
+stdout = "45\n"
+
+[[cases]]
+stdin = "4\n39999 39996 39993 0\n"
+stdout = "119988\n"

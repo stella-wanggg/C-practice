@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_07_reverse_name_main"
+title = "[大一上 #139] 交换姓和名 main (A类)"
+unit = "unit1"
+lesson = 1
+order = 7
+mode = "stdout"
+sources = ["reverse_name_main.c", "provided.c"]
+hint = '''
+1. read_line 和 reverse_name 已在 provided.c 中实现，声明原型后直接调用即可。
+2. 定义足够大的字符数组（如 char name[100]），调用 read_line(name, (int)sizeof(name) - 1) 读入（注意留 1 字节给 '\0'）。
+3. 调用 reverse_name(name) 后用 printf("%s\n", name) 输出。
+'''

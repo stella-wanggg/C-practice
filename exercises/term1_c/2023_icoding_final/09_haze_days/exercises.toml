@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_09_haze_days"
+title = "[大一上 #212] 雾霾天数统计 (B类)"
+unit = "unit4"
+lesson = 4
+order = 9
+mode = "stdout"
+sources = ["haze_days.c", "harness.c"]
+hint = '''
+1. 函数原型为 int count_qualified_days(int n, int T);。
+2. 在函数内循环读入 n 个整数，当 value <= T 时（注意与 #208 方向相反，这里是小于等于）计数加 1。
+3. 返回合格天数。
+'''

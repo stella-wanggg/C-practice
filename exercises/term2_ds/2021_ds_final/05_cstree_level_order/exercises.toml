@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds2_05_cstree_level_order"
+title = "[大一下 #180] 孩子兄弟树层序遍历 layer (B类)"
+unit = "unit7"
+lesson = 7
+order = 5
+mode = "stdout"
+sources = ["cstree_level_order.c", "harness.c"]
+hint = '''
+1. 若 root == NULL 直接返回；否则 queue_enter(Q, root)。
+2. 队列非空时：出队 node = (csnode *)queue_leave(Q) -> visit(node)。
+3. 沿着 child = node->first 依次沿 child = child->sibling 遍历所有孩子，将每个孩子全部入队！
+'''

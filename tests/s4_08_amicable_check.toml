@@ -1,0 +1,29 @@
+# 公开测试用例 — s4_08_amicable_check ([211] 亲密数对判断 is_intimate (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "220 284\n"
+stdout = "284 220\n"
+
+[[cases]]
+stdin = "2620 2924\n"
+stdout = "2924 2620\n"
+
+[[cases]]
+stdin = "580 290\n"
+stdout = "not\n"
+
+[[cases]]
+stdin = "284 220\n"
+stdout = "220 284\n"
+
+[[cases]]
+stdin = "1184 1210\n"
+stdout = "1210 1184\n"
+
+[[cases]]
+stdin = "1 1\n"
+stdout = "not\n"

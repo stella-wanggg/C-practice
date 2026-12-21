@@ -1,0 +1,29 @@
+# 公开测试用例 — s1_02_approx_e ([134] 求e的近似值 (A类))
+
+[[cases]]
+stdin = "9\n"
+stdout = "Approximation of e: 2.71828\n"
+
+[[cases]]
+stdin = "0\n"
+stdout = "Approximation of e: 1.00000\n"
+
+[[cases]]
+stdin = "1\n"
+stdout = "Approximation of e: 2.00000\n"
+
+[[cases]]
+stdin = "2\n"
+stdout = "Approximation of e: 2.50000\n"
+
+[[cases]]
+stdin = "3\n"
+stdout = "Approximation of e: 2.66667\n"
+
+[[cases]]
+stdin = "15\n"
+stdout = "Approximation of e: 2.71828\n"
+
+[[cases]]
+stdin = "30\n"
+stdout = "Approximation of e: 2.71828\n"

@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s3_01_triangle_area"
+title = "[大一上 #188] 三角形面积 area (B类)"
+unit = "unit3"
+lesson = 3
+order = 1
+mode = "stdout"
+sources = ["triangle_area.c", "harness.c"]
+hint = '''
+1. 先检查边长合法性：a <= 0 || b <= 0 || c <= 0 || a + b <= c || a + c <= b || b + c <= a，不满足则返回 -1.0。
+2. 合法时计算半周长 s = (a + b + c) / 2.0，再用 sqrt(s * (s - a) * (s - b) * (s - c)) 返回面积。
+'''

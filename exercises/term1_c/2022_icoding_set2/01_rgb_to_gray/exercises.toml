@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s2_01_rgb_to_gray"
+title = "[大一上 #166] 数字颜色三元组 (A类)"
+unit = "unit2"
+lesson = 2
+order = 1
+mode = "stdout"
+source = "rgb_to_gray.c"
+hint = '''
+1. 输入格式带小括号和逗号，scanf 应写为 scanf("(%d,%d,%d)", &R, &G, &B)。
+2. 亮度计算公式 I = round(R * 0.30 + G * 0.59 + B * 0.11)，需包含 <math.h>（编译已自动链接 -lm）。
+3. 输出格式 "(%d,%d,%d)\n"。
+'''

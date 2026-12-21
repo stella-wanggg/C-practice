@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds1_02_preorder_iterative"
+title = "[大一下 #120] 非递归先序遍历 pre_order (B类)"
+unit = "unit6"
+lesson = 6
+order = 2
+mode = "stdout"
+sources = ["preorder_iterative.c", "harness.c"]
+hint = '''
+1. 先特判空树：if (root == NULL) return;。
+2. 在栈上定义 Stack S; 并调用 init_stack(&S);（切勿使用未分配内存的 Stack *S 野指针！）。
+3. 根节点入栈；当 !is_empty(&S) 时：出栈 node -> visit_node(node) -> 先压右孩子、再压左孩子（LIFO 保证先访问左子树）。
+'''

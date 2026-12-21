@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_07_extract_int"
+title = "[大一上 #210] 字符串中的整数提取 get_int (B类)"
+unit = "unit4"
+lesson = 4
+order = 7
+mode = "stdout"
+sources = ["extract_int.c", "harness.c"]
+hint = '''
+1. 遍历字符串 s，遇到第一个数字字符 ('0'..'9') 时置 found = 1，并做 result = result * 10 + (s[i] - '0')。
+2. 当 found == 1 且遇到非数字字符时立即 break 结束提取。
+3. 若全程未发现数字，返回 0。
+'''

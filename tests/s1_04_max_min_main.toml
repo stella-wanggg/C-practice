@@ -1,0 +1,25 @@
+# 公开测试用例 — s1_04_max_min_main ([136] 输入数组找出最大最小 (A类))
+
+[[cases]]
+stdin = "15 1 56 2 7 9 85 99 3 5\n"
+stdout = "Largest: 99\nSmallest: 1\n"
+
+[[cases]]
+stdin = "-5 -1 -99 -2 -3 -4 -6 -7 -8 -10\n"
+stdout = "Largest: -1\nSmallest: -99\n"
+
+[[cases]]
+stdin = "0 0 0 0 0 0 0 0 0 0\n"
+stdout = "Largest: 0\nSmallest: 0\n"
+
+[[cases]]
+stdin = "1 2 3 4 5 6 7 8 9 10\n"
+stdout = "Largest: 10\nSmallest: 1\n"
+
+[[cases]]
+stdin = "10 9 8 7 6 5 4 3 2 1\n"
+stdout = "Largest: 10\nSmallest: 1\n"
+
+[[cases]]
+stdin = "1000000 -1000000 0 42 -42 999 -999 7 8 9\n"
+stdout = "Largest: 1000000\nSmallest: -1000000\n"

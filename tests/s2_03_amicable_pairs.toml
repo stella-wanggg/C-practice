@@ -1,0 +1,25 @@
+# 公开测试用例 — s2_03_amicable_pairs ([168] 亲密数对 main (A类))
+
+[[cases]]
+stdin = "3000\n"
+stdout = "(220,284)(1184,1210)(2620,2924)\n"
+
+[[cases]]
+stdin = "1\n"
+stdout = "\n"
+
+[[cases]]
+stdin = "219\n"
+stdout = "\n"
+
+[[cases]]
+stdin = "220\n"
+stdout = "(220,284)\n"
+
+[[cases]]
+stdin = "1200\n"
+stdout = "(220,284)(1184,1210)\n"
+
+[[cases]]
+stdin = "6000\n"
+stdout = "(220,284)(1184,1210)(2620,2924)(5020,5564)\n"

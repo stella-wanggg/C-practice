@@ -1,0 +1,534 @@
+{
+  "tests": [
+    {
+      "name": "s1_01_compare_dates",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_01_compare_dates",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_02_approx_e",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_02_approx_e",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_03_max_min_func",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_03_max_min_func",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_04_max_min_main",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_04_max_min_main",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_05_reverse_name",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_05_reverse_name",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_06_read_line",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_06_read_line",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_07_reverse_name_main",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_07_reverse_name_main",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_08_list_add_head",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_08_list_add_head",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s1_09_list_add_main",
+      "setup": "",
+      "run": "bash bin/grade.sh s1_09_list_add_main",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s2_01_rgb_to_gray",
+      "setup": "",
+      "run": "bash bin/grade.sh s2_01_rgb_to_gray",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s2_02_sum_of_factors",
+      "setup": "",
+      "run": "bash bin/grade.sh s2_02_sum_of_factors",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s2_03_amicable_pairs",
+      "setup": "",
+      "run": "bash bin/grade.sh s2_03_amicable_pairs",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s2_04_is_mirror",
+      "setup": "",
+      "run": "bash bin/grade.sh s2_04_is_mirror",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s2_05_is_mirror_main",
+      "setup": "",
+      "run": "bash bin/grade.sh s2_05_is_mirror_main",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s2_06_list_sort",
+      "setup": "",
+      "run": "bash bin/grade.sh s2_06_list_sort",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s3_01_triangle_area",
+      "setup": "",
+      "run": "bash bin/grade.sh s3_01_triangle_area",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s3_02_perfect_numbers",
+      "setup": "",
+      "run": "bash bin/grade.sh s3_02_perfect_numbers",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s3_03_golden_ratio",
+      "setup": "",
+      "run": "bash bin/grade.sh s3_03_golden_ratio",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s3_04_restore_matrix",
+      "setup": "",
+      "run": "bash bin/grade.sh s3_04_restore_matrix",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s3_05_trim_spaces",
+      "setup": "",
+      "run": "bash bin/grade.sh s3_05_trim_spaces",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s3_06_sort_kv",
+      "setup": "",
+      "run": "bash bin/grade.sh s3_06_sort_kv",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_01_sum_multiples_3",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_01_sum_multiples_3",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_02_non_decreasing",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_02_non_decreasing",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_03_char_count",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_03_char_count",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_04_dec_to_bin",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_04_dec_to_bin",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_05_water_quality",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_05_water_quality",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_06_set_intersection",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_06_set_intersection",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_07_extract_int",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_07_extract_int",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_08_amicable_check",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_08_amicable_check",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_09_haze_days",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_09_haze_days",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_10_list_delete",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_10_list_delete",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_11_replace_o_to_p",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_11_replace_o_to_p",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s4_12_prime_sum",
+      "setup": "",
+      "run": "bash bin/grade.sh s4_12_prime_sum",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s5_01_find_max",
+      "setup": "",
+      "run": "bash bin/grade.sh s5_01_find_max",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s5_02_reverse_print",
+      "setup": "",
+      "run": "bash bin/grade.sh s5_02_reverse_print",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "s5_03_climb_stairs",
+      "setup": "",
+      "run": "bash bin/grade.sh s5_03_climb_stairs",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds1_01_circular_queue",
+      "setup": "",
+      "run": "bash bin/grade.sh ds1_01_circular_queue",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds1_02_preorder_iterative",
+      "setup": "",
+      "run": "bash bin/grade.sh ds1_02_preorder_iterative",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds1_03_matrix_graph",
+      "setup": "",
+      "run": "bash bin/grade.sh ds1_03_matrix_graph",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds1_04_merge_seqlist",
+      "setup": "",
+      "run": "bash bin/grade.sh ds1_04_merge_seqlist",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds1_05_bst_level_order",
+      "setup": "",
+      "run": "bash bin/grade.sh ds1_05_bst_level_order",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds1_06_linear_probing",
+      "setup": "",
+      "run": "bash bin/grade.sh ds1_06_linear_probing",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds2_01_remove_divisible",
+      "setup": "",
+      "run": "bash bin/grade.sh ds2_01_remove_divisible",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds2_02_shared_nodes",
+      "setup": "",
+      "run": "bash bin/grade.sh ds2_02_shared_nodes",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds2_03_reverse_with_stack",
+      "setup": "",
+      "run": "bash bin/grade.sh ds2_03_reverse_with_stack",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds2_04_mirror_btree",
+      "setup": "",
+      "run": "bash bin/grade.sh ds2_04_mirror_btree",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds2_05_cstree_level_order",
+      "setup": "",
+      "run": "bash bin/grade.sh ds2_05_cstree_level_order",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds2_06_hash_sort",
+      "setup": "",
+      "run": "bash bin/grade.sh ds2_06_hash_sort",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds3_01_keep_even",
+      "setup": "",
+      "run": "bash bin/grade.sh ds3_01_keep_even",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds3_02_preorder_ext_stack",
+      "setup": "",
+      "run": "bash bin/grade.sh ds3_02_preorder_ext_stack",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds3_03_hash_chaining",
+      "setup": "",
+      "run": "bash bin/grade.sh ds3_03_hash_chaining",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds3_04_euler_path",
+      "setup": "",
+      "run": "bash bin/grade.sh ds3_04_euler_path",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    },
+    {
+      "name": "ds3_05_merge_sorted_arrays",
+      "setup": "",
+      "run": "bash bin/grade.sh ds3_05_merge_sorted_arrays",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[[exercises]]
+name = "ds1_04_merge_seqlist"
+title = "[大一下 #160] 合并非递减顺序表 (B类)"
+unit = "unit6"
+lesson = 6
+order = 4
+mode = "stdout"
+sources = ["merge_seqlist.c", "harness.c"]
+hint = '''
+1. initList(L): 将 L->last 初始化为 -1。
+2. inputData(L): 必须调用 read_num("%d", &val) 循环读取非负整数存入 L->elem[++L->last]，读到负数时停止。
+3. printList(L): 必须调用 print_num("%d ", L->elem[i]) 依次输出 L->elem[0..L->last]。
+4. merge(LA, LB, LC): 双指针归并 LA 与 LB 到 LC，务必更新 LC->last = k - 1！（原参考解答漏写了这一句）
+'''

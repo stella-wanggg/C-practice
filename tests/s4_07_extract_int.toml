@@ -1,0 +1,29 @@
+# 公开测试用例 — s4_07_extract_int ([210] 字符串中的整数提取 get_int (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "abc1234def\n"
+stdout = "1234\n"
+
+[[cases]]
+stdin = "1234.\n"
+stdout = "1234\n"
+
+[[cases]]
+stdin = "abcde\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "xyz0\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "a0042b\n"
+stdout = "42\n"
+
+[[cases]]
+stdin = "end987654\n"
+stdout = "987654\n"

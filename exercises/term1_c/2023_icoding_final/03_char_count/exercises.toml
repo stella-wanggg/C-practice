@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s4_03_char_count"
+title = "[大一上 #206] 指定字符的出现次数 (A类)"
+unit = "unit4"
+lesson = 4
+order = 3
+mode = "stdout"
+source = "char_count.c"
+hint = '''
+1. 使用 scanf(" %c", &c) 读取第一行的目标字符（前导空格可避免误读残留空白），再用 scanf("%1000s", s) 读取字符串。
+2. 遍历字符串 s 直到 '\0'，统计 s[i] == c 的次数并输出。
+'''

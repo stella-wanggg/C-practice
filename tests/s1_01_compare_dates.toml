@@ -1,0 +1,25 @@
+# 公开测试用例 — s1_01_compare_dates ([133] 比较日期 (A类))
+
+[[cases]]
+stdin = "12/6/22\n1/9/22\n"
+stdout = "Enter first date (mm/dd/yy): Enter second date (mm/dd/yy): 1/9/22 is earlier than 12/6/22\n"
+
+[[cases]]
+stdin = "3/6/08\n5/17/07\n"
+stdout = "Enter first date (mm/dd/yy): Enter second date (mm/dd/yy): 5/17/7 is earlier than 3/6/8\n"
+
+[[cases]]
+stdin = "5/17/07\n3/6/08\n"
+stdout = "Enter first date (mm/dd/yy): Enter second date (mm/dd/yy): 5/17/7 is earlier than 3/6/8\n"
+
+[[cases]]
+stdin = "4/15/21\n4/9/21\n"
+stdout = "Enter first date (mm/dd/yy): Enter second date (mm/dd/yy): 4/9/21 is earlier than 4/15/21\n"
+
+[[cases]]
+stdin = "1/1/00\n12/31/99\n"
+stdout = "Enter first date (mm/dd/yy): Enter second date (mm/dd/yy): 1/1/0 is earlier than 12/31/99\n"
+
+[[cases]]
+stdin = "2/28/24\n2/29/24\n"
+stdout = "Enter first date (mm/dd/yy): Enter second date (mm/dd/yy): 2/28/24 is earlier than 2/29/24\n"

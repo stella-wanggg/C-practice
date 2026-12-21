@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s5_02_reverse_print"
+title = "[大一上 #214弃] 逆序输出字符串 puts_rev (B类)"
+unit = "unit5"
+lesson = 5
+order = 2
+mode = "stdout"
+sources = ["reverse_print.c", "harness.c"]
+hint = '''
+1. 先计算字符串 s 的长度 len（遍历至 s[len] == '\0'）。
+2. 从 i = len - 1 递减到 0，用 putchar(s[i]) 逐字符逆序输出，最后输出换行符 putchar('\n')。
+'''

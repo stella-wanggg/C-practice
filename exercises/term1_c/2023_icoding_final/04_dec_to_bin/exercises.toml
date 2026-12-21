@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s4_04_dec_to_bin"
+title = "[大一上 #207] 十进制转二进制 (A类)"
+unit = "unit4"
+lesson = 4
+order = 4
+mode = "stdout"
+source = "dec_to_bin.c"
+hint = '''
+1. 特判 N == 0 时直接输出 "0\n"。
+2. 对 N > 0，不断将 N % 2 存入数组 remainder[32] 并令 N /= 2，直到 N == 0，最后倒序打印各位余数并换行。
+'''

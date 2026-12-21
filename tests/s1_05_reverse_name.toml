@@ -1,0 +1,25 @@
+# 公开测试用例 — s1_05_reverse_name ([137] 交换姓和名 reverse_name (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "William Clinton\n"
+stdout = "Clinton, W.\n"
+
+[[cases]]
+stdin = "   Lloyd    Fosdick   \n"
+stdout = "Fosdick, L.\n"
+
+[[cases]]
+stdin = "Alan Turing\n"
+stdout = "Turing, A.\n"
+
+[[cases]]
+stdin = "   Dennis   Ritchie\n"
+stdout = "Ritchie, D.\n"
+
+[[cases]]
+stdin = "X Y\n"
+stdout = "Y, X.\n"

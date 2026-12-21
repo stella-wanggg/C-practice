@@ -1,0 +1,25 @@
+# 公开测试用例 — ds1_02_preorder_iterative ([大一下 #120] 非递归先序遍历 pre_order (B类))
+
+[[cases]]
+stdin = "1 2 4 -1 -1 5 -1 -1 3 -1 6 -1 -1\n"
+stdout = "1 2 4 5 3 6\n"
+
+[[cases]]
+stdin = "-1\n"
+stdout = "EMPTY\n"
+
+[[cases]]
+stdin = "42 -1 -1\n"
+stdout = "42\n"
+
+[[cases]]
+stdin = "1 2 3 4 -1 -1 -1 -1 -1\n"
+stdout = "1 2 3 4\n"
+
+[[cases]]
+stdin = "1 -1 2 -1 3 -1 4 -1 -1\n"
+stdout = "1 2 3 4\n"
+
+[[cases]]
+stdin = "-10 -20 -1 -5 -1 -1 30 0 -1 -1 -1\n"
+stdout = "-10 -20 -5 30 0\n"

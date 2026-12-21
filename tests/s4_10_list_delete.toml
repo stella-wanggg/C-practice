@@ -1,0 +1,30 @@
+# 公开测试用例 — s4_10_list_delete ([213] 线性表查找并删除元素 del (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "9\n99 22 77 44 55 66 33 88 11\n22\n"
+stdout = "99 77 44 55 66 33 88 11\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "9\n99 22 77 44 55 66 33 88 11\n11\n"
+stdout = "99 22 77 44 55 66 33 88\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "9\n99 22 77 44 55 66 33 88 11\n99\n"
+stdout = "22 77 44 55 66 33 88 11\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "1\n5\n5\n"
+stdout = "\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "5\n-10 0 10 20 30\n0\n"
+stdout = "-10 10 20 30\n"
+trim_trailing_ws = true

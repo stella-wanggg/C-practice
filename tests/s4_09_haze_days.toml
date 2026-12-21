@@ -1,0 +1,25 @@
+# 公开测试用例 — s4_09_haze_days ([212] 雾霾天数统计 (B类))
+
+[[cases]]
+stdin = "3\n80\n114514 1919 810\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "2\n50\n10 50\n"
+stdout = "2\n"
+
+[[cases]]
+stdin = "10\n90\n70 80 90 100 110 120 130 140 150 160\n"
+stdout = "3\n"
+
+[[cases]]
+stdin = "1\n21\n0\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "4\n99\n99 100 98 40000\n"
+stdout = "2\n"
+
+[[cases]]
+stdin = "3\n60\n61 62 63\n"
+stdout = "0\n"

@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds2_06_hash_sort"
+title = "[大一下 #182] 哈希排序 xsort (B类)"
+unit = "unit7"
+lesson = 7
+order = 6
+mode = "stdout"
+sources = ["hash_sort.c", "harness.c"]
+hint = '''
+1. 若 n == 0 直接返回。
+2. 先遍历一遍数组求最大值 m（不能预设固定的 m 上限）。
+3. 使用 calloc(m + 1, sizeof(unsigned)) 动态开辟散列标记数组，对每个元素标记 count[a[i]] = 1，再从 1..m 依次收集写回原数组 a，最后 free(count)。
+'''

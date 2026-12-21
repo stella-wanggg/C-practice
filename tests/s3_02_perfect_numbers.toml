@@ -1,0 +1,29 @@
+# 公开测试用例 — s3_02_perfect_numbers ([189] 完全数 is_perfect (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "1 30\n"
+stdout = "(6)(28)\n"
+
+[[cases]]
+stdin = "7 27\n"
+stdout = "()\n"
+
+[[cases]]
+stdin = "1 1\n"
+stdout = "()\n"
+
+[[cases]]
+stdin = "6 6\n"
+stdout = "(6)\n"
+
+[[cases]]
+stdin = "1 1000\n"
+stdout = "(6)(28)(496)\n"
+
+[[cases]]
+stdin = "1 10000\n"
+stdout = "(6)(28)(496)(8128)\n"

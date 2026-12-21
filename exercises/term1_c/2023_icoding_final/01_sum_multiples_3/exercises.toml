@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_01_sum_multiples_3"
+title = "[大一上 #204] 求倍数的和 (A类)"
+unit = "unit4"
+lesson = 4
+order = 1
+mode = "stdout"
+source = "sum_multiples_3.c"
+hint = '''
+1. 先读入正整数 N，再用循环读入 N 个整数。
+2. 对每个读入的数 num，若 num % 3 == 0 则累加到 sum（建议使用 long long 防大数累加溢出）。
+3. 最后打印 sum 并换行。
+'''

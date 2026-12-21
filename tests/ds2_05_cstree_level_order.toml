@@ -1,0 +1,25 @@
+# 公开测试用例 — ds2_05_cstree_level_order ([大一下 #180] 孩子兄弟树层序遍历 layer (B类))
+
+[[cases]]
+stdin = "ABC#DE###F#GH###\n"
+stdout = "ABFGCDHE\n"
+
+[[cases]]
+stdin = "#\n"
+stdout = "EMPTY\n"
+
+[[cases]]
+stdin = "A##\n"
+stdout = "A\n"
+
+[[cases]]
+stdin = "AB#C#D#E###\n"
+stdout = "ABCDE\n"
+
+[[cases]]
+stdin = "ABCD#####\n"
+stdout = "ABCD\n"
+
+[[cases]]
+stdin = "ABDE##F##CG####\n"
+stdout = "ABCDFGE\n"

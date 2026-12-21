@@ -1,0 +1,25 @@
+# 公开测试用例 — s4_03_char_count ([206] 指定字符的出现次数 (A类))
+
+[[cases]]
+stdin = "s\nuesutcsise\n"
+stdout = "3\n"
+
+[[cases]]
+stdin = "a\nuestcop\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "w\nwhatifwhatifwelefttoday\n"
+stdout = "3\n"
+
+[[cases]]
+stdin = "z\nzzzzzzzzzz\n"
+stdout = "10\n"
+
+[[cases]]
+stdin = "a\na\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "a\nb\n"
+stdout = "0\n"

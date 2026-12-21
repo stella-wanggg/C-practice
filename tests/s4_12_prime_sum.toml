@@ -1,0 +1,33 @@
+# 公开测试用例 — s4_12_prime_sum ([215] 区间内的质数之和 (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "5 5\n"
+stdout = "5\n"
+
+[[cases]]
+stdin = "10 23\n"
+stdout = "83\n"
+
+[[cases]]
+stdin = "1 50\n"
+stdout = "328\n"
+
+[[cases]]
+stdin = "1 1\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "2 2\n"
+stdout = "2\n"
+
+[[cases]]
+stdin = "14 16\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "1 1000\n"
+stdout = "76127\n"

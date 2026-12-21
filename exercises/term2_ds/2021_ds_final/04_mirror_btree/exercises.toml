@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds2_04_mirror_btree"
+title = "[大一下 #179] 镜像二叉树 mirror (B类)"
+unit = "unit7"
+lesson = 7
+order = 4
+mode = "stdout"
+sources = ["mirror_btree.c", "harness.c"]
+hint = '''
+1. 若 tree == NULL，返回 NULL。
+2. 为新结点分配内存 (malloc(sizeof(btree_node)))，复制 tag = tree->tag。
+3. 递归构造：t->left = mirror(tree->right); t->right = mirror(tree->left);，切勿直接原地修改或共享原树节点指针！
+'''

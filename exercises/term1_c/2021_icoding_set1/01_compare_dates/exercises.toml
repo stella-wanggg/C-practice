@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_01_compare_dates"
+title = "[大一上 #133] 比较日期 (A类)"
+unit = "unit1"
+lesson = 1
+order = 1
+mode = "stdout"
+source = "compare_dates.c"
+hint = '''
+1. 先打印提示语 "Enter first date (mm/dd/yy): "，再用 scanf("%d/%d/%d", &m1, &d1, &y1) 读取第一个日期。
+2. 同理打印 "Enter second date (mm/dd/yy): " 并读取第二个日期。
+3. 按 年 -> 月 -> 日 的优先级依次比较两个日期，输出 "<较早日期> is earlier than <较晚日期>\n"。
+'''

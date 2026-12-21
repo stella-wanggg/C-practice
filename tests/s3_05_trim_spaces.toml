@@ -1,0 +1,29 @@
+# 公开测试用例 — s3_05_trim_spaces ([192] 去除字符串首尾空格 trim (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "   this is    a   test.    \n"
+stdout = "(this is    a   test.)\n"
+
+[[cases]]
+stdin = "no_spaces\n"
+stdout = "(no_spaces)\n"
+
+[[cases]]
+stdin = "    leading_only\n"
+stdout = "(leading_only)\n"
+
+[[cases]]
+stdin = "trailing_only    \n"
+stdout = "(trailing_only)\n"
+
+[[cases]]
+stdin = "   a   b   \n"
+stdout = "(a   b)\n"
+
+[[cases]]
+stdin = "     \n"
+stdout = "()\n"

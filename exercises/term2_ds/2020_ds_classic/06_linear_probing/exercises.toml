@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds1_06_linear_probing"
+title = "[大一下 #163] 哈希线性探测法 (B类)"
+unit = "unit6"
+lesson = 6
+order = 6
+mode = "stdout"
+sources = ["linear_probing.c", "harness.c"]
+hint = '''
+1. 创建大小为 13 的哈希表 hashTable[13]，用 0（或标记数组）表示空槽位。
+2. 对 arr[0..n-1] 每个正整数，计算初始位置 idx = arr[i] % 13；若已占用则 idx = (idx + 1) % 13，直到找到空位存入。
+3. 依次打印 hashTable[0..12]（用空格分隔，末尾换行）。
+'''

@@ -1,0 +1,25 @@
+# 公开测试用例 — ds3_02_preorder_ext_stack ([大一下 #198] 非递归先序遍历 preorder (B类))
+
+[[cases]]
+stdin = "ABD##E##CF##G##\n"
+stdout = "ABDECFG\n"
+
+[[cases]]
+stdin = "#\n"
+stdout = "EMPTY\n"
+
+[[cases]]
+stdin = "Z##\n"
+stdout = "Z\n"
+
+[[cases]]
+stdin = "ABCD#####\n"
+stdout = "ABCD\n"
+
+[[cases]]
+stdin = "A#B#C#D##\n"
+stdout = "ABCD\n"
+
+[[cases]]
+stdin = "AB#CD##E##F#G##\n"
+stdout = "ABCDEFG\n"

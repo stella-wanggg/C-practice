@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_08_list_add_head"
+title = "[大一上 #140] 链表-增加头结点 add_list (B类)"
+unit = "unit1"
+lesson = 1
+order = 8
+mode = "stdout"
+sources = ["list_add_head.c", "harness.c"]
+hint = '''
+1. 使用 malloc(sizeof(struct node)) 动态分配新结点，并检查返回值是否为 NULL。
+2. 设置 new_node->value = n; new_node->next = list;。
+3. 返回 new_node 作为新的表头指针。
+'''

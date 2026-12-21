@@ -1,0 +1,24 @@
+{
+  "name": "UESTC C & Data Structures Clings (c-exam-clings)",
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-ubuntu-24.04",
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:${containerEnv:HOME}/.local/bin",
+    "CLINGS_EDITOR": "code"
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "tamasfe.even-better-toml"
+      ],
+      "settings": {
+        "files.eol": "\n",
+        "files.encoding": "utf8",
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 800,
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  }
+}

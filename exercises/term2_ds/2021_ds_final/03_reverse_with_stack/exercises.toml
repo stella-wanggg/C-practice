@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds2_03_reverse_with_stack"
+title = "[大一下 #178] 用栈反转字符串 reverse (B类)"
+unit = "unit7"
+lesson = 7
+order = 3
+mode = "stdout"
+sources = ["reverse_with_stack.c", "harness.c"]
+hint = '''
+1. 使用 int c 接收 getchar()，循环读取直到 c == '.' || c == EOF，将每个字符 push(S, (char)c)。
+2. 循环 while (!empty(S)) 调用 putchar(pop(S)) 倒序输出（不包含 '.'）。
+3. 严禁定义额外数组，保证除栈外空间复杂度 O(1)。
+'''

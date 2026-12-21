@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s2_06_list_sort"
+title = "[大一上 #171] 链表-排序 list_sort (B类)"
+unit = "unit2"
+lesson = 2
+order = 6
+mode = "stdout"
+sources = ["list_sort.c", "harness.c"]
+hint = '''
+1. 注意 mlist 采用带哨兵头结点模式：L->head 是哑头结点（不存有效数据），第 1 个数据结点是 L->head.next。
+2. 当 L == NULL 或 L->length <= 1 时无需排序，直接返回。
+3. 冒泡排序外层执行 L->length - 1 趟，每趟从 current = L->head.next 开始相邻两两比较，若 current->data > current->next->data 则交换 data（或调整指针）。
+'''

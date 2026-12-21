@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s3_02_perfect_numbers"
+title = "[大一上 #189] 完全数 is_perfect (B类)"
+unit = "unit3"
+lesson = 3
+order = 2
+mode = "stdout"
+sources = ["perfect_numbers.c", "harness.c"]
+hint = '''
+1. 特别注意边界：m <= 1 不是完全数，必须直接返回 false（1 没有真因子，真因子之和为 0 != 1）。
+2. 对 m >= 2，初始化 sum = 1，遍历 i = 2..m/2，若 m % i == 0 则 sum += i，最后返回 sum == m。
+'''

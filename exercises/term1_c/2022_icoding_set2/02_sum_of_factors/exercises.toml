@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s2_02_sum_of_factors"
+title = "[大一上 #167] 求所有因子之和 (B类)"
+unit = "unit2"
+lesson = 2
+order = 2
+mode = "stdout"
+sources = ["sum_of_factors.c", "harness.c"]
+hint = '''
+1. 因子范围包括 1 但不包括 n 本身。因此 n <= 1 时应返回 0。
+2. 遍历 i 从 1 到 n / 2，若 n % i == 0 则累加 i（也可用 O(sqrt(n)) 优化）。
+'''

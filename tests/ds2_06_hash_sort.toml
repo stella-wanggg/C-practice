@@ -1,0 +1,25 @@
+# 公开测试用例 — ds2_06_hash_sort ([大一下 #182] 哈希排序 xsort (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "6\n5 2 9 1 7 3\n"
+stdout = "1 2 3 5 7 9\n"
+
+[[cases]]
+stdin = "5\n5 4 3 2 1\n"
+stdout = "1 2 3 4 5\n"
+
+[[cases]]
+stdin = "4\n1000 1 500 2\n"
+stdout = "1 2 500 1000\n"
+
+[[cases]]
+stdin = "0\n"
+stdout = "EMPTY\n"
+
+[[cases]]
+stdin = "1\n999\n"
+stdout = "999\n"

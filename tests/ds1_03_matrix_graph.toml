@@ -1,0 +1,25 @@
+# 公开测试用例 — ds1_03_matrix_graph ([大一下 #127] 邻接矩阵插入顶点与边 (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "0 7\nV 1\nV 2\nV 3\nA 1 2\nA 2 3\nA 2 1\nA 1 2\n"
+stdout = "1\n1\n1\n1\n1\n1\n0\nV=3 A=3\n0 1 0\n1 0 1\n0 0 0\n"
+
+[[cases]]
+stdin = "1 6\nV 10\nV 20\nV 30\nA 10 20\nA 20 10\nA 20 30\n"
+stdout = "1\n1\n1\n1\n0\n1\nV=3 A=2\n0 1 0\n1 0 1\n0 1 0\n"
+
+[[cases]]
+stdin = "0 5\nV 1\nV 1\nA 1 99\nA 99 1\nV 2\n"
+stdout = "1\n0\n0\n0\n1\nV=2 A=0\n0 0\n0 0\n"
+
+[[cases]]
+stdin = "0 3\nV 5\nA 5 5\nA 5 5\n"
+stdout = "1\n1\n0\nV=1 A=1\n1\n"
+
+[[cases]]
+stdin = "1 4\nV -1\nV 0\nV 1\nA -1 1\n"
+stdout = "1\n1\n1\n1\nV=3 A=1\n0 0 1\n0 0 0\n1 0 0\n"

@@ -1,0 +1,29 @@
+# 公开测试用例 — s4_04_dec_to_bin ([207] 十进制转二进制 (A类))
+
+[[cases]]
+stdin = "2\n"
+stdout = "10\n"
+
+[[cases]]
+stdin = "66\n"
+stdout = "1000010\n"
+
+[[cases]]
+stdin = "999\n"
+stdout = "1111100111\n"
+
+[[cases]]
+stdin = "0\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "1\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "26\n"
+stdout = "11010\n"
+
+[[cases]]
+stdin = "1000\n"
+stdout = "1111101000\n"

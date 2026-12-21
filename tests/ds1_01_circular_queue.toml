@@ -1,0 +1,25 @@
+# 公开测试用例 — ds1_01_circular_queue ([大一下 #113] 循环链表表示队列 (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "5\nE 10\nE 20\nL\nL\nL\n"
+stdout = "10\n20\nEMPTY\n"
+
+[[cases]]
+stdin = "3\nL\nL\nL\n"
+stdout = "EMPTY\nEMPTY\nEMPTY\n"
+
+[[cases]]
+stdin = "8\nE 1\nL\nE 2\nE 3\nL\nE 4\nL\nL\n"
+stdout = "1\n2\n3\n4\n"
+
+[[cases]]
+stdin = "6\nE -5\nE 0\nE 100\nL\nL\nL\n"
+stdout = "-5\n0\n100\n"
+
+[[cases]]
+stdin = "12\nE 1\nE 2\nE 3\nE 4\nE 5\nL\nL\nE 6\nL\nL\nL\nL\n"
+stdout = "1\n2\n3\n4\n5\n6\n"

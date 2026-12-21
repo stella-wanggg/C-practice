@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s2_04_is_mirror"
+title = "[大一上 #169] 判断字符串镜像 is_mirror (B类)"
+unit = "unit2"
+lesson = 2
+order = 4
+mode = "stdout"
+sources = ["is_mirror.c", "harness.c"]
+hint = '''
+1. 题目要求仅使用指针，不调用任何 <string.h> 库函数。
+2. 用指针 p1、p2 分别走到 s1、s2 末尾 '\0'，先比较两串长度是否相等；空串互为镜像应返回 1。
+3. 随后一个指针从 s1 首部正向移动，另一个从 s2 末尾字符反向移动，逐字符比对。
+'''

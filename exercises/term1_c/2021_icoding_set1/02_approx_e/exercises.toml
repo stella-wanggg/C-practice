@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_02_approx_e"
+title = "[大一上 #134] 求e的近似值 (A类)"
+unit = "unit1"
+lesson = 1
+order = 2
+mode = "stdout"
+source = "approx_e.c"
+hint = '''
+1. 使用 double 存储阶乘项 mul 和累加和 e，避免 int 阶乘在 n >= 13 时发生整型溢出。
+2. 当 n == 0 时，循环不执行，结果为 1.00000。
+3. 按格式 "Approximation of e: %.5f\n" 输出结果。
+'''

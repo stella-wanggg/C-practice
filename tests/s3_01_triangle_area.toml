@@ -1,0 +1,29 @@
+# 公开测试用例 — s3_01_triangle_area ([188] 三角形面积 area (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "3 4 5\n"
+stdout = "6.00\n"
+
+[[cases]]
+stdin = "1 2 3\n"
+stdout = "invalid\n"
+
+[[cases]]
+stdin = "5 5 5\n"
+stdout = "10.83\n"
+
+[[cases]]
+stdin = "0 3 4\n"
+stdout = "invalid\n"
+
+[[cases]]
+stdin = "-3 -4 -5\n"
+stdout = "invalid\n"
+
+[[cases]]
+stdin = "2.5 3.5 4.5\n"
+stdout = "4.35\n"

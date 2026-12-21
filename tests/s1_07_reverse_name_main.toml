@@ -1,0 +1,25 @@
+# 公开测试用例 — s1_07_reverse_name_main ([139] 交换姓和名 main (A类))
+
+[[cases]]
+stdin = "William Clinton\n"
+stdout = "Clinton, W.\n"
+
+[[cases]]
+stdin = "   Lloyd    Fosdick   \n"
+stdout = "Fosdick, L.\n"
+
+[[cases]]
+stdin = "Grace Hopper\n"
+stdout = "Hopper, G.\n"
+
+[[cases]]
+stdin = "   Ken   Thompson   \n"
+stdout = "Thompson, K.\n"
+
+[[cases]]
+stdin = "A B\n"
+stdout = "B, A.\n"
+
+[[cases]]
+stdin = "Ada   Lovelace"
+stdout = "Lovelace, A.\n"

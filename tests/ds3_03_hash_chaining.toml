@@ -1,0 +1,25 @@
+# 公开测试用例 — ds3_03_hash_chaining ([大一下 #199] 链地址法哈希冲突 hashing (B类))
+
+[[cases]]
+stdin = "4\n1 14 27 40\n"
+stdout = "[1]: 40 27 14 1\n"
+
+[[cases]]
+stdin = "6\n0 13 26 5 18 12\n"
+stdout = "[0]: 26 13 0\n[5]: 18 5\n[12]: 12\n"
+
+[[cases]]
+stdin = "0\n"
+stdout = "EMPTY\n"
+
+[[cases]]
+stdin = "1\n7\n"
+stdout = "[7]: 7\n"
+
+[[cases]]
+stdin = "4\n-1 -14 12 25\n"
+stdout = "[12]: 25 12 -14 -1\n"
+
+[[cases]]
+stdin = "7\n10 20 30 40 50 60 70\n"
+stdout = "[1]: 40\n[4]: 30\n[5]: 70\n[7]: 20\n[8]: 60\n[10]: 10\n[11]: 50\n"

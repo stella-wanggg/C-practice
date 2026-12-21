@@ -1,0 +1,25 @@
+# 公开测试用例 — s1_06_read_line ([138] 交换姓和名 read_line (B类))
+
+[[cases]]
+stdin = "5\nHelloWorld\n"
+stdout = "len=5 str=[Hello]\n"
+
+[[cases]]
+stdin = "20\nWilliam Clinton\n"
+stdout = "len=15 str=[William Clinton]\n"
+
+[[cases]]
+stdin = "10\n\n"
+stdout = "len=0 str=[]\n"
+
+[[cases]]
+stdin = "0\nabcdef\n"
+stdout = "len=0 str=[]\n"
+
+[[cases]]
+stdin = "5\n12345\n"
+stdout = "len=5 str=[12345]\n"
+
+[[cases]]
+stdin = "10\nNoNewlineAtEOF"
+stdout = "len=10 str=[NoNewlineA]\n"

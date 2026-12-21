@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s2_05_is_mirror_main"
+title = "[大一上 #170] 输入字符串并判断镜像 main (A类)"
+unit = "unit2"
+lesson = 2
+order = 5
+mode = "stdout"
+sources = ["is_mirror_main.c", "provided.c"]
+hint = '''
+1. 定义两个足够大的字符数组（如 char s1[256], s2[256]），切勿使用未初始化的 char * 野指针传给 scanf。
+2. 用 scanf("%255s %255s", s1, s2) 读入两个字符串，调用 provided.c 中的 is_mirror(s1, s2)。
+3. 返回非 0 输出 "yes\n"，否则输出 "no\n"。
+'''

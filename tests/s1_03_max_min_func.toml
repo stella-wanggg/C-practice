@@ -1,0 +1,25 @@
+# 公开测试用例 — s1_03_max_min_func ([135] 比较大小 max_min (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "5\n3 -1 9 0 4\n"
+stdout = "max=9 min=-1\n"
+
+[[cases]]
+stdin = "1\n77\n"
+stdout = "max=77 min=77\n"
+
+[[cases]]
+stdin = "4\n-10 -20 -3 -100\n"
+stdout = "max=-3 min=-100\n"
+
+[[cases]]
+stdin = "6\n5 5 5 5 5 5\n"
+stdout = "max=5 min=5\n"
+
+[[cases]]
+stdin = "10\n15 1 56 2 7 9 85 99 3 5\n"
+stdout = "max=99 min=1\n"

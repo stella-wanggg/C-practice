@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds2_02_shared_nodes"
+title = "[大一下 #177] 两单链表共享结点数 (B类)"
+unit = "unit7"
+lesson = 7
+order = 2
+mode = "stdout"
+sources = ["shared_nodes.c", "harness.c"]
+hint = '''
+1. 若 La->head == NULL || Lb->head == NULL 直接返回 0。
+2. 分别遍历到两链表尾部计算长度（或直接利用 La->len / Lb->len，建议同时验证尾结点指针是否相等）。
+3. 较长链表的指针先向前走 |len_a - len_b| 步使剩余长度对齐，然后两指针同步后移直到 p == q（按结点地址而非 data 值比较！），最后统计从相遇点到 NULL 的结点个数。
+'''

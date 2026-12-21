@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_02_non_decreasing"
+title = "[大一上 #205] 线性表非递减判断 (B类)"
+unit = "unit4"
+lesson = 4
+order = 2
+mode = "stdout"
+sources = ["non_decreasing.c", "harness.c"]
+hint = '''
+1. 遍历 i 从 0 到 lst->len - 2，比较相邻两项 lst->data[i] 与 lst->data[i + 1]。
+2. 若出现 lst->data[i] > lst->data[i + 1]，说明违例：按 "%d %d\n" 打印这两项，立即返回 0。
+3. 遍历完未发现违例（包括 len <= 1 的边界情况），返回 1（由 harness 打印 "yes\n"）。
+'''

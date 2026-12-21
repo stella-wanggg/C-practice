@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_06_set_intersection"
+title = "[大一上 #209] 求集合交集 intersect (B类)"
+unit = "unit4"
+lesson = 4
+order = 6
+mode = "stdout"
+sources = ["set_intersection.c", "harness.c"]
+hint = '''
+1. 注意数组结束标志：harness.c 读入以 -1 结尾的集合后，已将结束哨兵统一替换为 0。
+2. 按集合 A 中元素顺序遍历（直到 A[i] == 0），在内层遍历 B（直到 B[j] == 0），若相等则写入 C[k++] = A[i] 并 break。
+3. 循环结束后务必以 C[k] = 0 封尾！
+'''

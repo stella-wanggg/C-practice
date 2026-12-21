@@ -1,0 +1,14 @@
+[[exercises]]
+name = "ds2_01_remove_divisible"
+title = "[大一下 #176] 整除移除 remove_elem (B类)"
+unit = "unit7"
+lesson = 7
+order = 1
+mode = "stdout"
+sources = ["remove_divisible.c", "harness.c"]
+hint = '''
+1. 使用快慢双指针 i、j，时间复杂度 O(L->len)、空间复杂度 O(1)。
+2. 关键坑点：L->elem[i] 是有符号 int 而 f 是 unsigned！在 C 语言中 int % unsigned 会将负数隐式转为巨大无符号数导致取模出错！
+   务必写为 L->elem[i] % (int)f != 0。
+3. 最后更新 L->len = j。
+'''

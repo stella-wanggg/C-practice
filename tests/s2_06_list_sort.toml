@@ -1,0 +1,25 @@
+# 公开测试用例 — s2_06_list_sort ([171] 链表-排序 list_sort (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "10\n23 65 98 15 49 22 31 70 68 84\n"
+stdout = "15 22 23 31 49 65 68 70 84 98\n"
+
+[[cases]]
+stdin = "0\n"
+stdout = "EMPTY\n"
+
+[[cases]]
+stdin = "1\n99\n"
+stdout = "99\n"
+
+[[cases]]
+stdin = "5\n5 4 3 2 1\n"
+stdout = "1 2 3 4 5\n"
+
+[[cases]]
+stdin = "6\n-10 5 -10 0 5 -1\n"
+stdout = "-10 -10 -1 0 5 5\n"

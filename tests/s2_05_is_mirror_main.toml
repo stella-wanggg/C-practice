@@ -1,0 +1,25 @@
+# 公开测试用例 — s2_05_is_mirror_main ([170] 输入字符串并判断镜像 main (A类))
+
+[[cases]]
+stdin = "abcde edcba\n"
+stdout = "yes\n"
+
+[[cases]]
+stdin = "abcde edcb\n"
+stdout = "no\n"
+
+[[cases]]
+stdin = "abcde edcbA\n"
+stdout = "no\n"
+
+[[cases]]
+stdin = "a a\n"
+stdout = "yes\n"
+
+[[cases]]
+stdin = "a b\n"
+stdout = "no\n"
+
+[[cases]]
+stdin = "Hello\nolleH\n"
+stdout = "yes\n"

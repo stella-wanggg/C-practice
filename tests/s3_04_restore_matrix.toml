@@ -1,0 +1,35 @@
+# 公开测试用例 — s3_04_restore_matrix ([191] 还原压缩的三角方阵 (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "7 2 4 9 6 3 8 5 1 10 0\n"
+stdout = "0 0 0 7 0 0 2 4 0 9 6 3 8 5 1 10\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "42 0\n"
+stdout = "42\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "1 2 3 0\n"
+stdout = "0 1 2 3\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "1 2 3 4 5 6 0\n"
+stdout = "0 0 1 0 2 3 4 5 6\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "-1 -2 -3 -4 -5 -6 0\n"
+stdout = "0 0 -1 0 -2 -3 -4 -5 -6\n"
+trim_trailing_ws = true
+
+[[cases]]
+stdin = "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 0\n"
+stdout = "0 0 0 0 1 0 0 0 2 3 0 0 4 5 6 0 7 8 9 10 11 12 13 14 15\n"
+trim_trailing_ws = true

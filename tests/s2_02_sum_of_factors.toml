@@ -1,0 +1,29 @@
+# 公开测试用例 — s2_02_sum_of_factors ([167] 求所有因子之和 (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "220\n"
+stdout = "284\n"
+
+[[cases]]
+stdin = "284\n"
+stdout = "220\n"
+
+[[cases]]
+stdin = "1\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "17\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "28\n"
+stdout = "28\n"
+
+[[cases]]
+stdin = "10000\n"
+stdout = "14211\n"

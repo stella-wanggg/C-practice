@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_11_replace_o_to_p"
+title = "[大一上 #214] 容不得O replace (B类)"
+unit = "unit4"
+lesson = 4
+order = 11
+mode = "stdout"
+sources = ["replace_o_to_p.c", "harness.c"]
+hint = '''
+1. 遍历字符串 s 直到 s[i] == '\0'（不使用 <string.h> 库函数）。
+2. 仅将大写字母 'O' 替换为大写字母 'P'，小写字母 'o' 保持不变。
+3. 逐字符输出替换后的字符串，并在末尾输出换行符 '\n'。
+'''

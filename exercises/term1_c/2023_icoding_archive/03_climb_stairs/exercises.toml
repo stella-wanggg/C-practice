@@ -1,0 +1,12 @@
+[[exercises]]
+name = "s5_03_climb_stairs"
+title = "[大一上 #215弃] 没电梯真的很烦 爬楼梯 (B类)"
+unit = "unit5"
+lesson = 5
+order = 3
+mode = "stdout"
+sources = ["climb_stairs.c", "harness.c"]
+hint = '''
+1. 动态规划递推：f(0) = 1, f(1) = 1, f(2) = 2, f(n) = f(n - 1) + f(n - 2)。
+2. 用两个变量迭代计算即可，O(n) 时间、O(1) 空间，切勿使用指数级朴素递归。
+'''

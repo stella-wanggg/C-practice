@@ -1,0 +1,13 @@
+[[exercises]]
+name = "ds1_05_bst_level_order"
+title = "[大一下 #162] 二叉排序树层序遍历 (B类)"
+unit = "unit6"
+lesson = 6
+order = 5
+mode = "stdout"
+sources = ["bst_level_order.c", "harness.c"]
+hint = '''
+1. 若 n <= 0 直接返回；否则依次将 keys[0..n-1] 插入二叉排序树（小于等于放左子树，大于放右子树）。
+2. 用数组队列执行 BFS 层序遍历：根入队 -> 出队写回 keys[idx++] -> 若有左孩子入队 -> 若有右孩子入队。
+3. 遍历结束后释放 BST 结点内存。
+'''

@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s4_08_amicable_check"
+title = "[大一上 #211] 亲密数对判断 is_intimate (B类)"
+unit = "unit4"
+lesson = 4
+order = 8
+mode = "stdout"
+sources = ["amicable_check.c", "harness.c"]
+hint = '''
+1. sum_of_factor(x) 计算所有满足 1 <= i < x 且 x % i == 0 的真因子之和（x <= 1 返回 0）。
+2. is_intimate(m, n) 中分别求 sum_m = sum_of_factor(m) 与 sum_n = sum_of_factor(n)。
+3. 若 sum_m == n && sum_n == m，注意按题面要求先输出 n 再输出 m（"%d %d\n", n, m）；否则输出 "not\n"。
+'''

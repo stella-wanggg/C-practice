@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_04_max_min_main"
+title = "[大一上 #136] 输入数组找出最大最小 (A类)"
+unit = "unit1"
+lesson = 1
+order = 4
+mode = "stdout"
+sources = ["max_min_main.c", "provided.c"]
+hint = '''
+1. 函数 max_min 已由 provided.c 实现，只需声明原型并直接调用即可。
+2. 定义长度为 10 的数组 a[10]，循环读入 10 个整数，调用 max_min(a, 10, &max, &min)。
+3. 输出两行: "Largest: %d\nSmallest: %d\n"。
+'''

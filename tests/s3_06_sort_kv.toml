@@ -1,0 +1,25 @@
+# 公开测试用例 — s3_06_sort_kv ([193] 键值对数组排序 sort_kv (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "5\npear 30\napple 100\npineapple 20\norange 80\ndurian 10\n"
+stdout = "(apple=>100)(durian=>10)(orange=>80)(pear=>30)(pineapple=>20)\n"
+
+[[cases]]
+stdin = "1\nsolo 0\n"
+stdout = "(solo=>0)\n"
+
+[[cases]]
+stdin = "3\nc 3\nb 2\na 1\n"
+stdout = "(a=>1)(b=>2)(c=>3)\n"
+
+[[cases]]
+stdin = "4\naa 1\na 2\nab 3\nA 4\n"
+stdout = "(A=>4)(a=>2)(aa=>1)(ab=>3)\n"
+
+[[cases]]
+stdin = "3\nalpha -5\nbeta 0\ngamma 99\n"
+stdout = "(alpha=>-5)(beta=>0)(gamma=>99)\n"

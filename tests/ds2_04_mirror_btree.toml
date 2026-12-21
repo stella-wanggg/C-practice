@@ -1,0 +1,29 @@
+# 公开测试用例 — ds2_04_mirror_btree ([大一下 #179] 镜像二叉树 mirror (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "AB##CD##E##\n"
+stdout = "ACE##D##B##\n"
+
+[[cases]]
+stdin = "#\n"
+stdout = "#\n"
+
+[[cases]]
+stdin = "X##\n"
+stdout = "X##\n"
+
+[[cases]]
+stdin = "ABD##E##CF##G##\n"
+stdout = "ACG##F##BE##D##\n"
+
+[[cases]]
+stdin = "AB#C#D###\n"
+stdout = "A#BCD####\n"
+
+[[cases]]
+stdin = "ABCD#####\n"
+stdout = "A#B#C#D##\n"

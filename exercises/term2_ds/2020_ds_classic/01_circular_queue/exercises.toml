@@ -1,0 +1,15 @@
+[[exercises]]
+name = "ds1_01_circular_queue"
+title = "[大一下 #113] 循环链表表示队列 (B类)"
+unit = "unit6"
+lesson = 6
+order = 1
+mode = "stdout"
+sources = ["circular_queue.c", "harness.c"]
+hint = '''
+1. 带头结点的循环链表仅设尾指针 *LQ：
+   - init_queue: 分配头结点，令 (*LQ)->next = *LQ（空队时尾指针指向头结点本身）。
+   - enter_queue: 分配新结点，O(1) 尾插：newNode->next = (*LQ)->next; (*LQ)->next = newNode; *LQ = newNode;。
+   - leave_queue: 若 (*LQ)->next == *LQ 队空返回 false；否则取出 head = (*LQ)->next、front = head->next，删除 front。
+2. 关键坑点：如果出队的是队列中最后一个元素（front == *LQ），必须将 *LQ = head 复位，否则 *LQ 将成为悬空指针！
+'''

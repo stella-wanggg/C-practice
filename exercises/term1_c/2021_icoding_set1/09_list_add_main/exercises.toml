@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_09_list_add_main"
+title = "[大一上 #141] 链表-添加数据 main (A类)"
+unit = "unit1"
+lesson = 1
+order = 9
+mode = "stdout"
+sources = ["list_add_main.c", "provided.c"]
+hint = '''
+1. 先打印提示语 "Enter 3 integers: "。
+2. 初始化 struct node *list = NULL; 循环 3 次：读入整数 n -> list = add_list(list, n); -> 打印 "(*first).value = %d\n", list->value。
+3. 程序结束前遍历链表并用 free() 释放动态内存。
+'''

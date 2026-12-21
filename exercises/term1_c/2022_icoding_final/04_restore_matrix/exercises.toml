@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s3_04_restore_matrix"
+title = "[大一上 #191] 还原压缩的三角方阵 (B类)"
+unit = "unit3"
+lesson = 3
+order = 4
+mode = "stdout"
+sources = ["restore_matrix.c", "harness.c"]
+hint = '''
+1. 先遍历 a[] 直到遇到 0，统计非 0 元素个数 m。
+2. 由于 m = n*(n+1)/2，可直接用整数循环或 floor(sqrt(2.0 * m)) 求出方阵阶数 n。
+3. 对第 r 行 (0 <= r < n)：前 (n - 1 - r) 列填 0，后 (r + 1) 列依次从 a[] 取出填入，最后返回 n。
+'''

@@ -1,0 +1,16 @@
+[[exercises]]
+name = "ds1_03_matrix_graph"
+title = "[大一下 #127] 邻接矩阵插入顶点与边 (B类)"
+unit = "unit6"
+lesson = 6
+order = 3
+mode = "stdout"
+sources = ["matrix_graph.c", "harness.c"]
+hint = '''
+1. matrix_insert_vertex(G, v):
+   - 检查顶点数是否已满 (G->vexnum >= MAX_VERTEX_NUM) 或顶点 v 已存在 (matrix_locate_vertex(G, v) != -1)，满足则返回 false。
+   - 存入 G->vertex[idx] = v，初始化第 idx 行与第 idx 列为 0，G->vexnum++，返回 true。
+2. matrix_insert_arc(G, v, w):
+   - 用 matrix_locate_vertex 找 v、w 下标，任一不存在或弧已存在 (G->arcs[vi][wi] != 0) 返回 false。
+   - 设置 G->arcs[vi][wi] = 1；若为无向图 (G->type == UDG) 同步设置 G->arcs[wi][vi] = 1；G->arcnum++，返回 true。
+'''

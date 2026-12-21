@@ -1,0 +1,25 @@
+# 公开测试用例 — s5_02_reverse_print ([214弃] 逆序输出字符串 puts_rev (B类))
+
+[[cases]]
+stdin = "a\n"
+stdout = "a\n"
+
+[[cases]]
+stdin = "abcdef\n"
+stdout = "fedcba\n"
+
+[[cases]]
+stdin = "1234cba\n"
+stdout = "abc4321\n"
+
+[[cases]]
+stdin = "level\n"
+stdout = "level\n"
+
+[[cases]]
+stdin = "Hello~World!\n"
+stdout = "!dlroW~olleH\n"
+
+[[cases]]
+stdin = "AaBbCc123\n"
+stdout = "321cCbBaA\n"

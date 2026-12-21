@@ -1,0 +1,25 @@
+# 公开测试用例 — s4_05_water_quality ([208] 水质达标天数统计 qualified (B类))
+
+[[cases]]
+stdin = "5\n100\n90 80 100 200 400\n"
+stdout = "3\n"
+
+[[cases]]
+stdin = "1\n100\n80\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "1\n100\n100\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "4\n200\n0 199 200 40000\n"
+stdout = "2\n"
+
+[[cases]]
+stdin = "5\n150\n150 150 150 150 150\n"
+stdout = "5\n"
+
+[[cases]]
+stdin = "3\n120\n0 50 119\n"
+stdout = "0\n"

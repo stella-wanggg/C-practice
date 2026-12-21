@@ -1,0 +1,14 @@
+[[exercises]]
+name = "ds3_03_hash_chaining"
+title = "[大一下 #199] 链地址法哈希冲突 hashing (B类)"
+unit = "unit8"
+lesson = 8
+order = 3
+mode = "stdout"
+sources = ["hash_chaining.c", "harness.c"]
+hint = '''
+1. 哈希表长度为宏 P (= 13)，散列下标 hashval = ((keys[i] % P) + P) % P。
+2. 对每个 keys[i]，malloc 一个 hashnode，设置 key = keys[i]，并用头插法插入 ht[hashval]：
+   newnode->next = ht[hashval]; ht[hashval] = newnode;。
+3. 注意 n 是 keys 数组的长度，不是 ht 的长度！
+'''

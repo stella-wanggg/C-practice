@@ -1,0 +1,13 @@
+[[exercises]]
+name = "s1_06_read_line"
+title = "[大一上 #138] 交换姓和名 read_line (B类)"
+unit = "unit1"
+lesson = 1
+order = 6
+mode = "stdout"
+sources = ["read_line.c", "harness.c"]
+hint = '''
+1. 使用 int ch 接收 getchar() 的返回值，确保能正确判断 ch != '\n' && ch != EOF。
+2. 当 i < n 时把 ch 存入 str[i++]，超过 n 个字符时仍继续消费到行尾（丢弃多余字符）。
+3. 循环结束后务必写入 str[i] = '\0'，并返回 i。
+'''

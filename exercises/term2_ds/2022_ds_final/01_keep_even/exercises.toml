@@ -1,0 +1,12 @@
+[[exercises]]
+name = "ds3_01_keep_even"
+title = "[大一下 #197] 保留线性表中偶数 keep_even (B类)"
+unit = "unit8"
+lesson = 8
+order = 1
+mode = "stdout"
+sources = ["keep_even.c", "harness.c"]
+hint = '''
+1. 使用快慢双指针原地压缩：遍历 L->elem[0..L->len-1]，若 L->elem[i] % 2 == 0（0 和负偶数也满足），则写入 L->elem[j++]。
+2. 遍历结束后更新 L->len = j。
+'''

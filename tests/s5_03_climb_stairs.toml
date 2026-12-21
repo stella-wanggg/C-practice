@@ -1,0 +1,29 @@
+# 公开测试用例 — s5_03_climb_stairs ([215弃] 没电梯真的很烦 爬楼梯 (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "5\n"
+stdout = "8\n"
+
+[[cases]]
+stdin = "2\n"
+stdout = "2\n"
+
+[[cases]]
+stdin = "30\n"
+stdout = "1346269\n"
+
+[[cases]]
+stdin = "0\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "1\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "10\n"
+stdout = "89\n"

@@ -1,0 +1,29 @@
+# 公开测试用例 — s2_04_is_mirror ([169] 判断字符串镜像 is_mirror (B类))
+
+[[cases]]
+args = ["--unit"]
+stdout = "UNIT_OK\n"
+
+[[cases]]
+stdin = "abcde edcba\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "abcde edcb\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "abcde edcbA\n"
+stdout = "0\n"
+
+[[cases]]
+stdin = "racecar racecar\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "x x\n"
+stdout = "1\n"
+
+[[cases]]
+stdin = "12345 54321\n"
+stdout = "1\n"
